@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FRAT-GII Careers — Join Our Team</title>
+  <!-- Font Awesome 6 (Free) for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ----- RESET & BASE ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f0f4fb;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: #0b1a2e;
+      line-height: 1.5;
+      padding: 1.5rem;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 2.5rem;
+      box-shadow: 0 30px 60px -20px rgba(0, 20, 50, 0.15);
+      padding: 2.8rem 2.5rem;
+      transition: all 0.2s;
+    }
+
+    /* ----- TOP TAG ----- */
+    .top-tag {
+      display: inline-flex;
+      align-items: center;
+      background: #e9f0fc;
+      color: #1a4b8c;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.4rem 1.2rem;
+      border-radius: 40px;
+      letter-spacing: 0.2px;
+      margin-bottom: 2rem;
+      border: 1px solid #d2e0f5;
+    }
+
+    .top-tag i {
+      margin-right: 8px;
+      color: #1f5ea8;
+    }
+
+    /* ----- HERO ----- */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 2.8rem;
+      gap: 1.5rem;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      color: #09172b;
+      max-width: 750px;
+    }
+
+    .hero-text h1 span {
+      color: #1f5ea8;
+      background: linear-gradient(145deg, #1f5ea8, #2b6fc7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-text p {
+      font-size: 1.2rem;
+      color: #2b405e;
+      max-width: 600px;
+      margin-top: 0.8rem;
+      font-weight: 400;
+      line-height: 1.6;
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.8rem 2.5rem;
+      background: #f8fcff;
+      padding: 1rem 2.2rem;
+      border-radius: 80px;
+      border: 1px solid #e3ecf7;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+      margin-top: 1rem;
+    }
+
+    .stat-item {
+      display: flex;
+      align-items: baseline;
+      gap: 0.2rem;
+    }
+
+    .stat-number {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #09172b;
+    }
+
+    .stat-label {
+      font-weight: 500;
+      color: #3d5575;
+      font-size: 0.95rem;
+      margin-left: 0.1rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.8rem;
+    }
+
+    .btn-primary {
+      background: #0b1e33;
+      color: white;
+      border: none;
+      padding: 0.9rem 2.4rem;
+      border-radius: 60px;
+      font-weight: 600;
+      font-size: 1rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      transition: all 0.2s;
+      box-shadow: 0 12px 24px -10px rgba(11,30,51,0.25);
+      letter-spacing: 0.3px;
+    }
+
+    .btn-primary i {
+      font-size: 0.9rem;
+      transition: transform 0.2s;
+    }
+
+    .btn-primary:hover {
+      background: #1a3a5a;
+      transform: translateY(-2px);
+      box-shadow: 0 18px 30px -12px rgba(11,30,51,0.35);
+    }
+
+    .btn-primary:hover i {
+      transform: translateX(4px);
+    }
+
+    /* ----- SECTION TITLES ----- */
+    .section-title {
+      font-size: 2rem;
+      font-weight: 700;
+      margin: 3rem 0 0.5rem 0;
+      color: #09172b;
+      letter-spacing: -0.02em;
+    }
+
+    .section-sub {
+      color: #3d5575;
+      margin-bottom: 2rem;
+      font-size: 1.1rem;
+      font-weight: 400;
+    }
+
+    /* ----- JOB GRID ----- */
+    .job-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 1.8rem;
+      margin-bottom: 3rem;
+    }
+
+    .job-card {
+      background: #fafdff;
+      border-radius: 1.8rem;
+      padding: 1.8rem 1.5rem;
+      border: 1px solid #e5edf8;
+      transition: all 0.2s;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.01);
+    }
+
+    .job-card:hover {
+      border-color: #b6ccf0;
+      background: white;
+      box-shadow: 0 12px 28px -14px rgba(20, 60, 120, 0.10);
+      transform: translateY(-3px);
+    }
+
+    .job-title {
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: #09172b;
+    }
+
+    .job-dept {
+      display: inline-block;
+      background: #e4ebf6;
+      color: #1f4a7a;
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 0.2rem 1rem;
+      border-radius: 30px;
+      letter-spacing: 0.3px;
+      margin-top: 0.5rem;
+    }
+
+    .job-location {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #3f5a7a;
+      font-size: 0.9rem;
+      margin-top: 0.9rem;
+    }
+
+    .job-location i {
+      font-size: 0.8rem;
+      color: #5f7fa0;
+    }
+
+    .job-tag {
+      display: inline-block;
+      background: #ddeeff;
+      color: #0055aa;
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 0.2rem 0.9rem;
+      border-radius: 30px;
+      margin-top: 0.6rem;
+    }
+
+    /* ----- WHY FRAT-GII ----- */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2.5rem;
+      background: #f6fbff;
+      padding: 2.8rem 2.5rem;
+      border-radius: 2.5rem;
+      margin: 2rem 0 3rem 0;
+      border: 1px solid #e3edf9;
+    }
+
+    .why-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .why-item i {
+      font-size: 2rem;
+      color: #1f5ea8;
+      margin-bottom: 0.7rem;
+      background: #e5effa;
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 16px;
+    }
+
+    .why-item h4 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+      color: #09172b;
+    }
+
+    .why-item p {
+      color: #2c405c;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    /* ----- CTA BOX (ready to apply) ----- */
+    .cta-box {
+      background: linear-gradient(145deg, #0b1e33, #142f4a);
+      color: white;
+      border-radius: 2.5rem;
+      padding: 2.8rem 3rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 2rem;
+      box-shadow: 0 20px 40px -12px rgba(11,30,51,0.3);
+    }
+
+    .cta-box h2 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .cta-box p {
+      font-size: 1rem;
+      opacity: 0.85;
+      max-width: 420px;
+      margin-top: 0.3rem;
+      font-weight: 400;
+    }
+
+    .btn-cta {
+      background: white;
+      color: #0b1e33;
+      border: none;
+      padding: 0.9rem 2.8rem;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      cursor: pointer;
+      transition: all 0.2s;
+      box-shadow: 0 12px 24px -10px rgba(0,0,0,0.2);
+    }
+
+    .btn-cta i {
+      font-size: 0.9rem;
+      transition: transform 0.2s;
+    }
+
+    .btn-cta:hover {
+      background: #f0f7ff;
+      transform: scale(1.02);
+      box-shadow: 0 18px 30px -10px rgba(0,0,0,0.25);
+    }
+
+    .btn-cta:hover i {
+      transform: translateX(5px);
+    }
+
+    /* ----- FOOTER ----- */
+    .footer {
+      margin-top: 3.5rem;
+      color: #3a5577;
+      font-size: 0.9rem;
+      border-top: 1px solid #e3edf8;
+      padding-top: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer span i {
+      margin-right: 6px;
+      color: #1f5ea8;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 1.8rem;
+    }
+
+    .footer-social span {
+      cursor: default;
+    }
+
+    /* ====== APPLICATION FORM (modal) ====== */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(8, 20, 40, 0.55);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      padding: 1.5rem;
+    }
+
+    .modal-overlay.active {
+      display: flex;
+    }
+
+    .modal-card {
+      background: white;
+      max-width: 560px;
+      width: 100%;
+      padding: 2.5rem 2.5rem 2.5rem;
+      border-radius: 2.5rem;
+      box-shadow: 0 40px 80px rgba(0,0,0,0.25);
+      animation: modalFadeUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      max-height: 95vh;
+      overflow-y: auto;
+    }
+
+    @keyframes modalFadeUp {
+      0% { opacity: 0; transform: scale(0.96) translateY(20px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    .modal-card h2 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #09172b;
+      letter-spacing: -0.02em;
+    }
+
+    .modal-card .sub {
+      color: #3d5575;
+      margin-bottom: 1.8rem;
+      font-size: 0.95rem;
+      border-bottom: 1px solid #e9f0f8;
+      padding-bottom: 1rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.4rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.85rem;
+      color: #1a2a44;
+      margin-bottom: 0.3rem;
+      letter-spacing: 0.2px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.75rem 1.2rem;
+      border: 1px solid #d9e3ef;
+      border-radius: 40px;
+      font-size: 0.95rem;
+      background: #fafdff;
+      transition: 0.15s;
+      font-family: inherit;
+    }
+
+    .form-group textarea {
+      border-radius: 20px;
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: #1f5ea8;
+      box-shadow: 0 0 0 4px rgba(31, 94, 168, 0.08);
+      background: white;
+    }
+
+    .file-upload-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .file-upload-wrapper input[type="file"] {
+      padding: 0.5rem 0;
+      border: none;
+      background: transparent;
+      border-radius: 0;
+      font-size: 0.9rem;
+    }
+
+    .file-upload-wrapper small {
+      color: #3f5a7a;
+      font-size: 0.8rem;
+      margin-top: 0.1rem;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 1rem;
+      margin-top: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-submit {
+      background: #0b1e33;
+      color: white;
+      border: none;
+      padding: 0.9rem 2.2rem;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.2s;
+      flex: 1;
+      min-width: 140px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .btn-submit:hover {
+      background: #1a3a5a;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 20px -10px rgba(11,30,51,0.2);
+    }
+
+    .btn-close-modal {
+      background: #eef3f9;
+      color: #1f3a5a;
+      border: none;
+      padding: 0.9rem 2rem;
+      border-radius: 60px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .btn-close-modal:hover {
+      background: #dce4ef;
+    }
+
+    .success-message {
+      display: none;
+      background: #e4f5ea;
+      color: #0f4b2a;
+      padding: 1rem 1.2rem;
+      border-radius: 60px;
+      text-align: center;
+      font-weight: 600;
+      margin-top: 1.5rem;
+      border: 1px solid #b7dfc9;
+    }
+
+    .success-message.show {
+      display: block;
+    }
+
+    /* custom scroll for modal */
+    .modal-card::-webkit-scrollbar {
+      width: 5px;
+    }
+    .modal-card::-webkit-scrollbar-track {
+      background: #eef3f8;
+      border-radius: 10px;
+    }
+    .modal-card::-webkit-scrollbar-thumb {
+      background: #b6ccf0;
+      border-radius: 10px;
+    }
+
+    /* ----- RESPONSIVE ----- */
+    @media (max-width: 850px) {
+      .container { padding: 1.8rem; }
+      .hero { flex-direction: column; }
+      .hero-stats { 
+        flex-wrap: wrap; 
+        gap: 1rem 2rem; 
+        border-radius: 40px;
+        padding: 1rem 1.8rem;
+        width: 100%;
+      }
+      .hero-actions { width: 100%; }
+      .btn-primary { width: 100%; justify-content: center; }
+      .hero-text h1 { font-size: 2.4rem; }
+      .cta-box { flex-direction: column; align-items: flex-start; gap: 1.8rem; padding: 2.2rem; }
+      .btn-cta { width: 100%; justify-content: center; }
+    }
+
+    @media (max-width: 500px) {
+      .container { padding: 1.2rem; border-radius: 1.8rem; }
+      .job-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr; padding: 2rem 1.5rem; }
+      .hero-stats { justify-content: flex-start; }
+      .modal-card { padding: 1.8rem; }
+      .modal-actions { flex-direction: column; }
+      .btn-submit, .btn-close-modal { width: 100%; justify-content: center; }
+      .cta-box h2 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- top tag -->
+  <div class="top-tag">
+    <i class="fas fa-bolt"></i> We're hiring · 15 open roles
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Build your career with <span>FRAT-GII.</span></h1>
+      <p>We're growing a multidisciplinary team across sales, finance, operations, technology and creative. Join a workplace where your work moves the business forward — and your career with it.</p>
+    </div>
+    <div class="hero-actions">
+      <div class="hero-stats">
+        <div class="stat-item"><span class="stat-number">15</span><span class="stat-label">Open Positions</span></div>
+        <div class="stat-item"><span class="stat-number">6</span><span class="stat-label">Departments</span></div>
+        <div class="stat-item"><span class="stat-number">100%</span><span class="stat-label">Online Application</span></div>
+        <div class="stat-item"><span class="stat-number">48h</span><span class="stat-label">Review Window</span></div>
+      </div>
+      <button class="btn-primary" id="heroApplyBtn">
+        Apply now <i class="fas fa-arrow-right"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Open positions -->
+  <h2 class="section-title">Open positions</h2>
+  <p class="section-sub">Pick the role that fits you best and apply in minutes.</p>
+
+  <div class="job-grid">
+    <div class="job-card">
+      <div class="job-title">Sales Development Rep</div>
+      <div class="job-dept">Sales</div>
+      <div class="job-location"><i class="fas fa-map-pin"></i> Remote · Full-time</div>
+      <div class="job-tag"><i class="far fa-clock"></i> 48h review</div>
+    </div>
+    <div class="job-card">
+      <div class="job-title">Financial Analyst</div>
+      <div class="job-dept">Finance</div>
+      <div class="job-location"><i class="fas fa-map-pin"></i> New York · Hybrid</div>
+      <div class="job-tag"><i class="far fa-clock"></i> 48h review</div>
+    </div>
+    <div class="job-card">
+      <div class="job-title">Operations Manager</div>
+      <div class="job-dept">Operations</div>
+      <div class="job-location"><i class="fas fa-map-pin"></i> Chicago · On-site</div>
+      <div class="job-tag"><i class="far fa-clock"></i> 48h review</div>
+    </div>
+    <div class="job-card">
+      <div class="job-title">Full-Stack Engineer</div>
+      <div class="job-dept">Technology</div>
+      <div class="job-location"><i class="fas fa-map-pin"></i> Austin · Remote</div>
+      <div class="job-tag"><i class="far fa-clock"></i> 48h review</div>
+    </div>
+    <div class="job-card">
+      <div class="job-title">Creative Lead</div>
+      <div class="job-dept">Creative</div>
+      <div class="job-location"><i class="fas fa-map-pin"></i> Los Angeles · Hybrid</div>
+      <div class="job-tag"><i class="far fa-clock"></i> 48h review</div>
+    </div>
+    <div class="job-card">
+      <div class="job-title">Data & Analytics Intern</div>
+      <div class="job-dept">Technology</div>
+      <div class="job-location"><i class="fas fa-map-pin"></i> Remote · Internship</div>
+      <div class="job-tag"><i class="far fa-clock"></i> 48h review</div>
+    </div>
+  </div>
+
+  <!-- Why FRAT-GII -->
+  <h2 class="section-title" style="margin-top: 0.5rem;">Why FRAT-GII</h2>
+  <div class="why-grid">
+    <div class="why-item">
+      <i class="fas fa-users"></i>
+      <h4>People-first culture</h4>
+      <p>Mentorship, growth and a team that supports each other every day.</p>
+    </div>
+    <div class="why-item">
+      <i class="fas fa-chart-line"></i>
+      <h4>Stable, growing company</h4>
+      <p>Join a business with a clear vision and the resources to execute it.</p>
+    </div>
+    <div class="why-item">
+      <i class="fas fa-bullseye"></i>
+      <h4>Real impact</h4>
+      <p>Your work directly shapes how we serve customers and partners.</p>
+    </div>
+  </div>
+
+  <!-- CTA: Ready to apply? -->
+  <div class="cta-box">
+    <div>
+      <h2>Ready to apply?</h2>
+      <p>Submit your details, upload your CV, ID and cover letter — it takes less than 5 minutes.</p>
+    </div>
+    <button class="btn-cta" id="ctaApplyBtn">
+      Apply now <i class="fas fa-arrow-right"></i>
+    </button>
+  </div>
+
+  <!-- footer -->
+  <div class="footer">
+    <span><i class="far fa-copyright"></i> 2026 FRAT-GII. All rights reserved.</span>
+    <div class="footer-social">
+      <span><i class="fab fa-linkedin"></i> LinkedIn</span>
+      <span><i class="fab fa-twitter"></i> Twitter</span>
+    </div>
+  </div>
+</div>
+
+<!-- ====== MODAL APPLICATION FORM ====== -->
+<div class="modal-overlay" id="applicationModal">
+  <div class="modal-card">
+    <h2>Apply to FRAT-GII</h2>
+    <p class="sub">Fill in your details and attach your documents. We'll review within 48h.</p>
+
+    <form id="applicationForm" method="POST" enctype="multipart/form-data">
+      <!-- hidden field for formsubmit.co to forward to liumkimsu@gmail.com -->
+      <input type="hidden" name="_to" value="liumkimsu@gmail.com">
+
+      <div class="form-group">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="name" placeholder="e.g. Alex Rivera" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" placeholder="alex@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="position">Position interested in</label>
+        <input type="text" id="position" name="position" placeholder="e.g. Sales Development Rep" required>
+      </div>
+
+      <div class="form-group">
+        <label>Upload documents (CV, ID, cover letter)</label>
+        <div class="file-upload-wrapper">
+          <input type="file" name="attachments[]" multiple accept=".pdf,.doc,.docx,.jpg,.png,.txt" required>
+          <small>PDF, DOC, JPG, PNG — max 5MB each</small>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Short note (optional)</label>
+        <textarea id="message" name="message" placeholder="Why are you interested in FRAT-GII?"></textarea>
+      </div>
+
+      <div class="modal-actions">
+        <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Send application</button>
+        <button type="button" class="btn-close-modal" id="closeModalBtn">Close</button>
+      </div>
+
+      <div class="success-message" id="successMessage">
+        <i class="fas fa-check-circle"></i> Application sent! We'll get back to you within 48h.
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+  (function() {
+    const modal = document.getElementById('applicationModal');
+    const openBtns = document.querySelectorAll('#heroApplyBtn, #ctaApplyBtn');
+    const closeBtn = document.getElementById('closeModalBtn');
+    const form = document.getElementById('applicationForm');
+    const successMsg = document.getElementById('successMessage');
+
+    // open modal
+    function openModal(e) {
+      e.preventDefault();
+      modal.classList.add('active');
+      successMsg.classList.remove('show');
+      form.reset();
+    }
+
+    openBtns.forEach(btn => btn.addEventListener('click', openModal));
+
+    // close modal
+    function closeModal() {
+      modal.classList.remove('active');
+    }
+
+    closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', function(e) {
+      if (e.target === modal) closeModal();
+    });
+
+    // handle form submission (forward to email via formsubmit.co)
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const fileInput = form.querySelector('input[type="file"]');
+      if (fileInput.files.length === 0) {
+        alert('Please attach at least one document (CV, ID, or cover letter).');
+        return;
+      }
+
+      const formData = new FormData(form);
+      const endpoint = 'https://formsubmit.co/ajax/liumkimsu@gmail.com';
+
+      const submitBtn = form.querySelector('.btn-submit');
+      const originalText = submitBtn.innerHTML;
+      submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+      submitBtn.disabled = true;
+
+      fetch(endpoint, {
+        method: 'POST',
+        body: formData,
+        headers: { 'Accept': 'application/json' }
+      })
+      .then(response => {
+        if (!response.ok) throw new Error('Network error');
+        return response.json();
+      })
+      .then(data => {
+        submitBtn.innerHTML = originalText;
+        submitBtn.disabled = false;
+        successMsg.classList.add('show');
+        // auto close after 4s
+        setTimeout(() => {
+          closeModal();
+          form.reset();
+          successMsg.classList.remove('show');
+        }, 4000);
+      })
+      .catch(error => {
+        console.error('Submit error:', error);
+        alert('There was an error sending your application. Please try again or contact us directly.');
+        submitBtn.innerHTML = originalText;
+        submitBtn.disabled = false;
+      });
+    });
+
+  })();
+</script>
+
+<!-- note: uses formsubmit.co to forward all fields + attachments to liumkimsu@gmail.com -->
+</body>
+</html>
